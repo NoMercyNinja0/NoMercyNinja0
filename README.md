@@ -16,6 +16,14 @@ An app for Android and iPhone, made for training in India.
 - One plain JavaScript app inside native shells (Java on Android, Swift on iPhone), with a Supabase server and the Claude API for reading photos
 - From the first build to App Store review in eleven days: [see every version](https://github.com/NoMercyNinja0/GymDay/blob/main/CHANGELOG.md)
 
+#### 📊 [India food warning labels](https://github.com/NoMercyNinja0/india-food-warning-labels): a data science project
+
+In November 2026, India's Supreme Court ordered red warning signs on food packs that are high in fat, sugar or salt. I checked how many packs would get one, using real data on 3,216 products.
+
+- 74 of every 100 packs would get at least one warning with the limits the UK uses
+- [Try the interactive page](https://nomercyninja0.github.io/india-food-warning-labels/): move the limits, or look up a product
+- It also measures two fixes I sent to [Open Food Facts](https://world.openfoodfacts.org), the free food database behind it. Both were accepted ([names](https://github.com/openfoodfacts/openfoodfacts-server/pull/15802), [flavours and colours](https://github.com/openfoodfacts/openfoodfacts-server/pull/15814)), and 1,282 Indian labels are now read better
+
 #### Beyond code
 
 - 🤖 **Robotics:** 1st place in Maze Follower at the St. Joseph's Bot '19 national robotics contest, and winner of the Line Follower and Pick and Place challenges at SP Robotics Maker Lab (2019)
