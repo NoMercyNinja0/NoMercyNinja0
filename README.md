@@ -24,6 +24,14 @@ In November 2026, India's Supreme Court ordered red warning signs on food packs 
 - [Try the interactive page](https://nomercyninja0.github.io/india-food-warning-labels/): move the limits, or look up a product
 - It also measures two fixes I sent to [Open Food Facts](https://world.openfoodfacts.org), the free food database behind it. Both were accepted ([names](https://github.com/openfoodfacts/openfoodfacts-server/pull/15802), [flavours and colours](https://github.com/openfoodfacts/openfoodfacts-server/pull/15814)), and 1,282 Indian labels are now read better
 
+#### 🏁 [Does the grid decide the race?](https://github.com/NoMercyNinja0/f1-grid-effect): Formula 1 data
+
+I used every Formula 1 Grand Prix from 1950 to 2026 to measure how much a place on the starting grid is worth, and whether the new 2026 cars changed it.
+
+- Since 2010 the front row has won 78% of races. But a car sent to the back by a penalty wins back about 77% of the places it lost, so the grid matters mostly because fast cars qualify in front
+- The new 2026 cars: no change that 23 races can show
+- [Try the interactive page](https://nomercyninja0.github.io/f1-grid-effect/): pick a grid slot and see what it is worth
+
 #### Beyond code
 
 - 🤖 **Robotics:** 1st place in Maze Follower at the St. Joseph's Bot '19 national robotics contest, and winner of the Line Follower and Pick and Place challenges at SP Robotics Maker Lab (2019)
